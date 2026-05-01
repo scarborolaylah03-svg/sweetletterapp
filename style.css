@@ -1,0 +1,15 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom, #ffe6f0, #fff);
+}
+
+.button {
+    -fx-background-color: #ff66a3;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-background-radius: 10;
+}
+
+.label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #333;
+}
